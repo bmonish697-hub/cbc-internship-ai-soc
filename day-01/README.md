@@ -1,6 +1,6 @@
 # Day 1: The alert queue
 
-What I built: ...
+What I built: 
 
 What it printed: ...
 
