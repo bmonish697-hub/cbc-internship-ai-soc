@@ -1,10 +1,10 @@
 # Day 1: The alert queue
 
-What I built: 
+What I built: i read the 18 alerts in the alert queue
 
-What it printed: ...
+What it printed: it printed the 
 
-What I learned: ...
+What I learned: i found out about the alerts in day 1 and the levels in it
 
 ![output](output_day1.png)
 
