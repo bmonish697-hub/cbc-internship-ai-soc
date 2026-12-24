@@ -2,7 +2,7 @@
 
 What I built: i read the 18 alerts in the alert queue
 
-What it printed: it printed the 
+What it printed: it showed the alerts and which alerts area at which level
 
 What I learned: i found out about the alerts in day 1 and the levels in it
 
