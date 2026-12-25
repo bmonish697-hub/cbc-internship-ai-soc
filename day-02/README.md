@@ -1,10 +1,10 @@
 # Day 2: Triage: what first?
 
-What I built: ...
+What I built: built the top 5 alrets
 
-What it printed: ...
+What it printed: printed the top 5 alerts
 
-What I learned: ...
+What I learned: about what is score
 
 ![output](output_day2.png)
 
