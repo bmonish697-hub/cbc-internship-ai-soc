@@ -1,10 +1,10 @@
 # Day 3: Brute force
 
-What I built: ...
+What I built: brute force checking
 
-What it printed: ...
+What it printed: it printed normal fail 0
 
-What I learned: ...
+What I learned: learned about brute force
 
 ![output](output_day3.png)
 
