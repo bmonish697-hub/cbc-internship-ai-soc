@@ -1,10 +1,10 @@
 # Day 4: Success after failure
 
-What I built: ...
+What I built: success after many failed attempts 
 
-What it printed: ...
+What it printed: 0 suspicious attempts 
 
-What I learned: ...
+What I learned: if the attempt is more than 5 it is suspicious
 
 ![output](output_day4.png)
 
