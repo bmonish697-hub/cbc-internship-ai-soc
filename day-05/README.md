@@ -1,10 +1,10 @@
 # Day 5: Web attacks
 
-What I built: ...
+What I built: attack request locator
 
-What it printed: ...
+What it printed: how many attack requests occured and mostly from where
 
-What I learned: ...
+What I learned: about attack requests
 
 ![output](output_day5.png)
 
