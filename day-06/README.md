@@ -1,10 +1,10 @@
 # Day 6: Threat intel
 
-What I built: ...
+What I built: Implement threat intel script to check blocklist
 
-What it printed: ...
+What it printed: external blocks
 
-What I learned: ...
+What I learned: This script checks external addresses in logs against a shared blocklist 
 
 ![output](output_day6.png)
 
