@@ -1,10 +1,10 @@
 # Day 7: One timeline
 
-What I built: ...
+What I built: timeline generation for logs
 
-What it printed: ...
+What it printed: printed the timeline for logs
 
-What I learned: ...
+What I learned: how many events occurred within the timeline
 
 ![output](output_day7.png)
 
