@@ -1,10 +1,10 @@
 # Day 8: MITRE ATT&CK
 
-What I built: ...
+What I built: attack mapping
 
-What it printed: ...
+What it printed: how many times the attack have been happened and what type
 
-What I learned: ...
+What I learned: mapping attacks
 
 ![output](output_day8.png)
 
